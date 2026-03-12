@@ -1,0 +1,7 @@
+{
+    "URL":"http://localhost:3000/matches",
+    "Token":"second",
+    "debug":true,
+    "httpprint":false,
+    "port":50000
+}
